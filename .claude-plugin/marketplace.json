@@ -1,0 +1,14 @@
+{
+  "name": "devdave93",
+  "description": "Dawid Fabisiak's Claude Code mods.",
+  "owner": {
+    "name": "Dawid Fabisiak"
+  },
+  "plugins": [
+    {
+      "name": "skewer",
+      "source": "./",
+      "description": "Quote parts of Claude's answer into the prompt and answer them one by one."
+    }
+  ]
+}

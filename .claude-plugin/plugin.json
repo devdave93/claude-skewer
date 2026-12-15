@@ -1,0 +1,11 @@
+{
+  "name": "skewer",
+  "version": "1.0.0",
+  "description": "Reply to parts of Claude's answer: select text in the chat and quote it verbatim into the prompt (> …) with a line for your answer.",
+  "author": { "name": "Dawid Fabisiak" },
+  "homepage": "https://github.com/devdave93/claude-skewer",
+  "repository": "https://github.com/devdave93/claude-skewer",
+  "license": "MIT",
+  "keywords": ["quote", "reply", "prompt", "grilling", "mod"],
+  "types": "./types/index.d.ts"
+}
